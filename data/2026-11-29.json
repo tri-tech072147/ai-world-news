@@ -492,5 +492,57 @@
     "body": "",
     "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
     "date": "2026年11月10日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "Fiber-optic cables reveal hidden secrets of small earthquakes",
+    "summary": "A network of fiber-optic cables buried underground may soon help scientists understand earthquakes in unprecedented detail, turning everyday telecommunications infrastructure into thousands of highly…",
+    "body": "sensitive seismic sensors. Researchers led by Kim Young-hee, a professor at Seoul National University, used distributed acoustic sensing (DAS) technology to reconstruct the rupture process of a magnitude 2 earthquake at millisecond resolution.…",
+    "url": "https://www.koreatimes.co.kr/southkorea/20261129/fiber-optic-cables-reveal-hidden-secrets-of-small-earthquakes?utm_source=rss",
+    "date": "2026年11月29日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "date": "2026年11月28日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+    "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+    "body": "",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+    "date": "2026年11月28日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+    "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+    "body": "",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+    "date": "2026年11月28日"
   }
 ]
