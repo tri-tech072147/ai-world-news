@@ -544,5 +544,31 @@
     "body": "",
     "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
     "date": "2026年11月28日"
+  },
+  {
+    "feedKey": "Guardian",
+    "feedLabel": "The Guardian AI",
+    "feedColor": "#2e7d32",
+    "flag": "🇬🇧",
+    "country": "英国",
+    "countryKey": "gb",
+    "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+    "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problemsThe mood at the Royal Society meeting was anxious, to say the least.…",
+    "body": "The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of announcements of AI-assisted solutions to problems that had stood for decades or more.It didn’t help people’s nerves that in the run-up to the meeting, having already stunned mathematicians by solving the…",
+    "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+    "date": "2026年11月29日"
+  },
+  {
+    "feedKey": "e27",
+    "feedLabel": "e27 Asia Tech",
+    "feedColor": "#148f77",
+    "flag": "🇸🇬",
+    "country": "シンガポール",
+    "countryKey": "other",
+    "title": "When AI writes your CV and AI screens it, who gets hired?",
+    "summary": "Consider two candidates with similar qualifications and experience applying for the same job. One spends an evening carefully rewriting their CV.…",
+    "body": "The other uses AI to identify the employer’s requirements, reorganise their experience and tailor the wording accordingly. Both submit their applications. Which one gets an interview? The answer may have less to do with [ ] The post When AI writes your CV and AI screens it, who gets hired? appeared first on e27.",
+    "url": "https://e27.co/when-ai-writes-your-cv-and-ai-screens-it-who-gets-hired-20261116/",
+    "date": "2026年11月29日"
   }
 ]
