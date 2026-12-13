@@ -518,5 +518,44 @@
     "body": "",
     "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
     "date": "2026年11月10日"
+  },
+  {
+    "feedKey": "SCMP_Tech",
+    "feedLabel": "SCMP Tech & AI",
+    "feedColor": "#c0392b",
+    "flag": "🇨🇳",
+    "country": "中国",
+    "countryKey": "cn",
+    "title": "Was the Industrial Revolution good for ordinary people? It depends",
+    "summary": "The BBC recently held a panel debate on the promise and perils of artificial intelligence. Referring to the history of Western technologies, panellist and academic Louisa Munch caused an online stir…",
+    "body": "by saying, “They were saying before about how these technological advancements improve living standards. This isn’t the case if we look at history. “If we look at the last massive wave of technological development, the Industrial Revolution, this eventually led to the crash of 1929. It led to two...",
+    "url": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
+    "date": "2026年12月13日"
+  },
+  {
+    "feedKey": "SCMP_Tech",
+    "feedLabel": "SCMP Tech & AI",
+    "feedColor": "#c0392b",
+    "flag": "🇨🇳",
+    "country": "中国",
+    "countryKey": "cn",
+    "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
+    "summary": "If the headline prices of Chinese artificial intelligence-powered video generators are to be believed, creating highly realistic AI videos costs just a few cents per second.…",
+    "body": "But are they to be believed? No, according to many users and analysts, who said the cost of generating usable content for both professional and ordinary users remained far higher – sometimes over 20 times the headline rate – owing to continued issues surrounding the underlying technology. “Just like chipmaking, video...",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+    "date": "2026年12月13日"
+  },
+  {
+    "feedKey": "Guardian",
+    "feedLabel": "The Guardian AI",
+    "feedColor": "#2e7d32",
+    "flag": "🇬🇧",
+    "country": "英国",
+    "countryKey": "gb",
+    "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+    "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida propertiesAnthony Albanese will tell tech chiefs their companies must “be a solution, not an…",
+    "body": "accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida.The prime minister touched down in Miami on Sunday for a meeting of the world’s 20 biggest economies, hosted by Donald Trump. Continue reading...",
+    "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+    "date": "2026年12月13日"
   }
 ]
