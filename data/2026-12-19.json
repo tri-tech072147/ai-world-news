@@ -609,5 +609,70 @@
     "body": "power in January. \"The American people are demanding we act. They're worried definitely, correctly so, about AI and its effects on them and on the world. We intend to act early in the next Congress,\" Schumer told reporters at a news conference outlining his vision for the term ahead.…",
     "url": "https://www.koreatimes.co.kr/world/20261219/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress?utm_source=rss",
     "date": "2026年12月18日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "P&G Korea pivots to bet on people in AI era",
+    "summary": "Rohini Venkateswaran, who took the helm of P G Korea in August, is still familiarizing herself with the country’s consumer market and Korean culture.…",
+    "body": "With 22 years of experience at the global household product company and a career of leadership at regional offices in India, the United States and Dubai, she understands how to cope with different environments and set guidelines for local employees of different backgrounds. Artificial intelligence (AI), meanwhile, has further complicated her view towards corporate manpower.…",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261219/pg-korea-pivots-to-bet-on-people-in-ai-era?utm_source=rss",
+    "date": "2026年12月19日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "White House highlights S. Korean investment commitments ahead of Lee-Trump summit",
+    "summary": "WASHINGTON — The White House on Friday highlighted South Korea's investment commitments in the United States, including those in the energy, semiconductor and shipbuilding sectors, ahead of a summit…",
+    "body": "between Presidents Lee Jae Myung and Donald Trump. In a press release touting Trump's economic achievements through deals with South Korea, the White House reiterated Seoul's $350 billion investment commitment under a bilateral trade deal, saying Trump has secured investments to \"rebuild and expand critical industries\" in the United States. \"These investments expand the U.S.…",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/white-house-highlights-s-korean-investment-commitments-ahead-of-lee-trump-summit?utm_source=rss",
+    "date": "2026年12月19日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "date": "2026年12月18日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "date": "2026年12月18日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+    "body": "",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "date": "2026年12月18日"
   }
 ]
