@@ -570,5 +570,57 @@
     "body": "",
     "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
     "date": "2026年11月10日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "date": "2026年12月20日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "date": "2026年12月20日"
+  },
+  {
+    "feedKey": "SCMP_Tech",
+    "feedLabel": "SCMP Tech & AI",
+    "feedColor": "#c0392b",
+    "flag": "🇨🇳",
+    "country": "中国",
+    "countryKey": "cn",
+    "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+    "summary": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between…",
+    "body": "the two powers. The legislation has also raised concerns among Washington’s allies, some of which would be affected by the proposed restrictions. The bills must now be approved by the House of Representatives before they can become law. A vote is expected on Monday, although the outcome remains...",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+    "date": "2026年12月20日"
+  },
+  {
+    "feedKey": "Heise",
+    "feedLabel": "Heise Online",
+    "feedColor": "#b7950b",
+    "flag": "🇩🇪",
+    "country": "ドイツ",
+    "countryKey": "de",
+    "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
+    "summary": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets haben einen unsichtbaren Preis.",
+    "body": "",
+    "url": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "date": "2026年12月20日"
   }
 ]
