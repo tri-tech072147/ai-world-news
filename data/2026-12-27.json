@@ -648,5 +648,70 @@
     "body": "the first film. The eight-part series is the first installment of a long-term project to adapt all seven novels with a new cast. Coupang Play holds exclusive Korean rights and released the first two episodes at 5 p.m. Friday. It will add one episode weekly. Early ratings are positive. As of Sunday, the series scored 4.2 out of 5 on Watcha Pedia, a ㅣlocal film and TV review site.…",
     "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261227/korean-fans-welcome-hbos-harry-potter-praising-detail-missing-from-films?utm_source=rss",
     "date": "2026年12月27日"
+  },
+  {
+    "feedKey": "SCMP_Tech",
+    "feedLabel": "SCMP Tech & AI",
+    "feedColor": "#c0392b",
+    "flag": "🇨🇳",
+    "country": "中国",
+    "countryKey": "cn",
+    "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+    "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh…",
+    "body": "security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet Caixin. Settlement accounts linked to direct bank-enterprise payment services involving more than 50 third-party payment providers were targeted, Caixin reported on...",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+    "date": "2026年12月27日"
+  },
+  {
+    "feedKey": "SCMP_Tech",
+    "feedLabel": "SCMP Tech & AI",
+    "feedColor": "#c0392b",
+    "flag": "🇨🇳",
+    "country": "中国",
+    "countryKey": "cn",
+    "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+    "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online…",
+    "body": "content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the...",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+    "date": "2026年12月27日"
+  },
+  {
+    "feedKey": "Guardian",
+    "feedLabel": "The Guardian AI",
+    "feedColor": "#2e7d32",
+    "flag": "🇬🇧",
+    "country": "英国",
+    "countryKey": "gb",
+    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+    "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternativeFor years, we’ve been told that an AI future is inevitable – by science-fiction…",
+    "body": "films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it.The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously according to the laws of nature. Continue reading...",
+    "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+    "date": "2026年12月27日"
+  },
+  {
+    "feedKey": "Heise",
+    "feedLabel": "Heise Online",
+    "feedColor": "#b7950b",
+    "flag": "🇩🇪",
+    "country": "ドイツ",
+    "countryKey": "de",
+    "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
+    "summary": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
+    "body": "",
+    "url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "date": "2026年12月27日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+    "summary": "KHARKIV REGION, Ukraine — When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature.…",
+    "body": "Two days earlier, she had learned how she would leave her front-line village: on a ground robot. Ukraine has come to rely on such robots in the kill zone , where drones hunt anything that moves. The robots mostly haul food and ammunition to front-line positions, sparing soldiers dangerous trips into the zone, which has expanded to up to 30 kilometers (19 miles) on either side of the front line.…",
+    "url": "https://www.koreatimes.co.kr/economy/20261227/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village?utm_source=rss",
+    "date": "2026年12月27日"
   }
 ]
