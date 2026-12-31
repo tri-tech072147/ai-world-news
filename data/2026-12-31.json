@@ -557,5 +557,70 @@
     "body": "",
     "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
     "date": "2026年11月10日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+    "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+    "body": "",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "Questions every CEO should ask in 2027",
+    "summary": "At the beginning of each year, companies draw up business plans and set targets for revenue and profit growth. It was a ritual I repeated annually throughout my years as a corporate executive.…",
+    "body": "Yet as CEOs enter 2027, they should ask themselves, before considering how much to grow, whether the way they have pursued growth thus far is still viable. Korea’s semiconductor-led economic growth does not reflect the business conditions faced by every company. Even within the same economy, differences in growth between industries and companies may widen.…",
+    "url": "https://www.koreatimes.co.kr/opinion/20261231/questions-every-ceo-should-ask-in-2027?utm_source=rss",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "Guardian",
+    "feedLabel": "The Guardian AI",
+    "feedColor": "#2e7d32",
+    "flag": "🇬🇧",
+    "country": "英国",
+    "countryKey": "gb",
+    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+    "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is…",
+    "body": "superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”.“I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X.…",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+    "date": "2026年12月30日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+    "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+    "body": "",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "date": "2026年12月30日"
+  },
+  {
+    "feedKey": "ITmediaAI",
+    "feedLabel": "ITmedia AI+",
+    "feedColor": "#6c3483",
+    "flag": "🇯🇵",
+    "country": "日本",
+    "countryKey": "jp",
+    "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+    "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+    "body": "",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+    "date": "2026年12月30日"
   }
 ]
