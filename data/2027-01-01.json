@@ -518,5 +518,83 @@
     "body": "",
     "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
     "date": "2026年11月10日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "AI is coming up with math that even experts find strange",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "TechCrunch",
+    "feedLabel": "TechCrunch AI",
+    "feedColor": "#0a8a5c",
+    "flag": "🇺🇸",
+    "country": "米国",
+    "countryKey": "us",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "body": "",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "Guardian",
+    "feedLabel": "The Guardian AI",
+    "feedColor": "#2e7d32",
+    "flag": "🇬🇧",
+    "country": "英国",
+    "countryKey": "gb",
+    "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+    "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power.…",
+    "body": "They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypseThe reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story.Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT.…",
+    "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "[New Year Special] Korea's push to extend retirement age drives generational conflict over shrinking job market",
+    "summary": "A push to raise Korea's legal retirement age from 60 to 65 is turning into a contest between two generations over a limited supply of stable jobs that pay well.…",
+    "body": "Young job seekers fear it will shut them out. Workers approaching 60 say they cannot afford to give those jobs up. “Even now the job market is hard, so do we really have to do this at this point? Many people around me say it is very difficult to get jobs,” a soldier wishing to be identified only with his surname Song, 28, who was planning to look for work after his discharge, told The Korea…",
+    "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/new-year-special-koreas-push-to-extend-retirement-age-drives-generational-conflict-over-shrinking-job-market?utm_source=rss",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "KoreaTimes",
+    "feedLabel": "Korea Times Tech",
+    "feedColor": "#2471a3",
+    "flag": "🇰🇷",
+    "country": "韓国",
+    "countryKey": "other",
+    "title": "[New Year Special] Global IBs see KOSPI reclaiming 7,000 in 2027 as Seoul stocks too cheap to stay down",
+    "summary": "Korea's benchmark KOSPI had a roller-coaster year in 2026 that saw the index soar to record highs before surrendering much of its gains.…",
+    "body": "Still global investment banks (IBs) see scope for a strong recovery, with five of them putting the upper end of their forecasts between 7,000 and 8,000 points. Speaking to The Korea Times, the five IBs cited attractive valuations, robust earnings growth and continued progress on corporate governance reform as key drivers of the recovery.…",
+    "url": "https://www.koreatimes.co.kr/economy/20270101/new-year-special-global-ibs-see-kospi-reclaiming-7000-in-2027-as-seoul-stocks-too-cheap-to-stay-down?utm_source=rss",
+    "date": "2026年12月31日"
+  },
+  {
+    "feedKey": "TechCabal",
+    "feedLabel": "TechCabal",
+    "feedColor": "#b7950b",
+    "flag": "🌍",
+    "country": "アフリカ",
+    "countryKey": "other",
+    "title": "2026 in review: What did Africa actually do with AI?",
+    "summary": "AI moved beyond hype in Africa in 2026. Data centres attracted major investment, startups explored commercial opportunities, governments developed local-language models, and companies restructured…",
+    "body": "their workforces. But who captured the value?",
+    "url": "https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/",
+    "date": "2026年12月31日"
   }
 ]
